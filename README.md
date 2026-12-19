@@ -17,8 +17,4 @@
   <img src="https://img.shields.io/badge/HTML-9D4EDD?style=for-the-badge&logo=html5&logoColor=white" />
 </p>
 
-<h2 align="center">Projects</h2>
 
-<h2 align="center">Projects</h2>
-  </a>
-</p>
