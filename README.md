@@ -6,7 +6,7 @@
   <img src="https://raw.githubusercontent.com/Nek0Bot/Nek0Bot/main/Purple%20Magic.png" width="280" alt="Purple Magic" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/It's%20called%20%22Times%20are%20Changing%22%20%E2%80%94%20by%20Purple%20Magic-7B2CBF?style=flat-square" />
+  <img src="https://img.shields.io/badge/It's%20called%20%22Times%20are%20Changing%22%20%E2%80%94%20by%20Purple%20Magic-7B2CBF?style=for-the-badge" height="45" />
 </p>
 
 <h2 align="center">Tech Stack</h2>
