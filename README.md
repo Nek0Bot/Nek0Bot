@@ -5,6 +5,9 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nek0Bot/Nek0Bot/main/Purple%20Magic.png" width="280" alt="Purple Magic" />
 </p>
+<p align="center">
+  <b><i>It's called "Times are Changing" — by Purple Magic.</i></b>
+</p>
 
 <h2 align="center">Tech Stack</h2>
 
