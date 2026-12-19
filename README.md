@@ -19,16 +19,6 @@
 
 <h2 align="center">Projects</h2>
 
-<p align="center">
-  <a href="https://github.com/Nek0Bot/Nek0Bot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nek0Bot&repo=Nek0Bot&theme=radical" />
-  </a>
-  <a href="https://github.com/Nek0Bot/AI-literasi">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nek0Bot&repo=AI-literasi&theme=radical" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/Nek0Bot/PoS-Rumah">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nek0Bot&repo=PoS-Rumah&theme=radical" />
+<h2 align="center">Projects</h2>
   </a>
 </p>
