@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nek0Bot/Nek0Bot/main/Purple_Magic.png" width="280" alt="Purple Magic" />
+  <img src="https://raw.githubusercontent.com/Nek0Bot/Nek0Bot/main/Purple%20Magic.png" width="280" alt="Purple Magic" />
 </p>
 
 <h2 align="center">Tech Stack</h2>
